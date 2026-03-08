@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLight - Privacy Policy</title>
+  <style>
+    :root {
+      --teal: #2A9D8F;
+      --teal-dark: #1E8A7D;
+      --cream: #F5F1E6;
+      --dark: #1A1A1A;
+      --red: #E63946;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                   'Helvetica Neue', Arial, sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.75;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+
+    header {
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 100%);
+      color: white;
+      padding: 40px 32px 32px;
+      border-radius: 16px;
+      margin-bottom: 28px;
+      text-align: center;
+    }
+    header .app-name {
+      font-size: 2.4rem;
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    header .subtitle {
+      font-size: 1rem;
+      opacity: 0.85;
+      margin-bottom: 12px;
+    }
+    header .dates {
+      font-size: 0.82rem;
+      opacity: 0.65;
+    }
+
+    .summary-banner {
+      background: white;
+      border-left: 5px solid var(--teal);
+      border-radius: 0 12px 12px 0;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-weight: 600;
+      color: var(--teal-dark);
+      font-size: 1rem;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    h2 {
+      color: var(--teal);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(42,157,143,0.15);
+    }
+    p { margin-bottom: 12px; font-size: 0.96rem; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      padding-left: 22px;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+    li { margin-bottom: 7px; }
+
+    .highlight {
+      background: rgba(42,157,143,0.08);
+      border-left: 4px solid var(--teal);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    .no-collect {
+      background: rgba(42,157,143,0.06);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-weight: 600;
+      color: var(--teal-dark);
+      font-size: 0.93rem;
+      margin-top: 10px;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    strong { font-weight: 600; }
+
+    footer {
+      text-align: center;
+      color: rgba(26,26,26,0.4);
+      font-size: 0.82rem;
+      margin-top: 40px;
+      line-height: 2;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="app-name">GreenLight</div>
+    <div class="subtitle">Privacy Policy</div>
+    <div class="dates">Effective date: 22 Feb 2026 &nbsp;&bull;&nbsp; Last updated: 2 Mar 2026</div>
+  </header>
+
+  <div class="summary-banner">
+    GreenLight does not collect, store, or share any personal data on any server.
+    Everything stays on your device.
+  </div>
+
+  <section>
+    <h2>Overview</h2>
+    <p>
+      GreenLight ("the app") is a weather decision tool for outdoor activities
+      such as cycling, running, and hiking. This policy explains plainly what
+      data the app accesses, why, and what happens to it.
+    </p>
+    <p>
+      We have designed GreenLight so that it works without any account, sign-up,
+      or personal profile. The app fetches publicly available weather data based
+      on your current location and stores your settings locally on your device.
+      That is the full extent of its data handling.
+    </p>
+  </section>
+
+  <section>
+    <h2>Location Access</h2>
+    <p>
+      The app requests access to your device's precise location for one purpose:
+      to determine your geographic coordinates so it can fetch local weather data.
+    </p>
+    <ul>
+      <li>Location is requested when you open the app or trigger a weather refresh.</li>
+      <li>
+        Your coordinates are sent directly to
+        <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>
+        — a free, open-source weather service — to retrieve current conditions and forecasts.
+      </li>
+      <li>Your coordinates are <strong>never</strong> transmitted to the app developer or any other third party.</li>
+      <li>Location data is not stored on your device beyond the active fetch request.</li>
+      <li>No location history is kept.</li>
+    </ul>
+    <div class="highlight">
+      If you use the commute route feature, you can optionally save a home address
+      and destination address locally on your device. These are only used to fetch
+      weather at those locations and are never uploaded to any server.
+    </div>
+    <div class="no-collect">
+      We never store, log, track, or share your location history.
+    </div>
+  </section>
+
+  <section>
+    <h2>Preferences and App Settings</h2>
+    <p>
+      GreenLight saves your preferences locally on your device using Android's
+      standard shared-preferences storage. This data never leaves your device.
+      Preferences stored include:
+    </p>
+    <ul>
+      <li>Weather threshold settings (temperature, wind speed, rain chance, and rain amount limits)</li>
+      <li>Preset mode selection (Cautious / Balanced / Hardcore / Custom)</li>
+      <li>Unit preference (metric or imperial)</li>
+      <li>Dark mode preference</li>
+      <li>Optional commute home and destination addresses</li>
+      <li>Commute schedule (days of week, leave and return times)</li>
+    </ul>
+    <div class="no-collect">
+      All preferences are stored locally only. They are never uploaded, synced,
+      backed up to the cloud, or transmitted to any server.
+    </div>
+  </section>
+
+  <section>
+    <h2>Third-Party Services</h2>
+    <p>The app communicates with the following external services:</p>
+    <ul>
+      <li>
+        <strong>Open-Meteo Weather API</strong>
+        (<a href="https://open-meteo.com" target="_blank" rel="noopener">open-meteo.com</a>)
+        — receives your latitude and longitude to return weather data.
+        Open-Meteo is a free, open-source service that does not require registration.
+        See their privacy policy at open-meteo.com.
+      </li>
+      <li>
+        <strong>Open-Meteo Air Quality API</strong> — receives your latitude and longitude
+        to return the air quality index (AQI). Same service as above.
+      </li>
+      <li>
+        <strong>OpenStreetMap Nominatim</strong> — used only if you use the commute route
+        address search feature. Address search queries are sent to Nominatim's public
+        geocoding API. No account is required.
+        See <a href="https://wiki.openstreetmap.org/wiki/Nominatim/Privacy_Policy" target="_blank" rel="noopener">Nominatim's privacy policy</a>.
+      </li>
+    </ul>
+    <p>
+      No advertising SDKs, analytics frameworks, crash reporters, social media
+      integrations, or tracking libraries are present in the app.
+    </p>
+  </section>
+
+  <section>
+    <h2>Home Screen Widgets</h2>
+    <p>
+      GreenLight offers optional home screen widgets that display your current
+      weather decision. Widget data is populated from the same on-device weather
+      fetch and stored only in Android's app widget data store on your device.
+      No widget data is sent to any server.
+    </p>
+  </section>
+
+  <section>
+    <h2>Data We Do Not Collect</h2>
+    <ul>
+      <li>No account, email address, name, or personal identifier is requested or stored.</li>
+      <li>No device identifiers (IMEI, advertising ID, Android ID, etc.) are collected.</li>
+      <li>No usage analytics, screen tracking, or event telemetry are collected.</li>
+      <li>No crash reports are transmitted to any external service.</li>
+      <li>No data is sold, rented, shared with, or disclosed to third parties.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Data Security</h2>
+    <p>
+      Because GreenLight does not transmit or store personal data on any server,
+      there is no server-side data to secure or breach. Your preferences remain
+      on your device and are subject to Android's standard application sandboxing
+      and device security.
+    </p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>
+      GreenLight does not knowingly collect any personal information from children
+      under the age of 13. The app does not collect any personal information from
+      any user, regardless of age.
+    </p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>
+      If we update this privacy policy, the revised version will be published at
+      this URL and the "Last updated" date at the top of this page will be changed.
+      Continued use of the app after any changes constitutes acceptance of the
+      updated policy.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      If you have any questions or concerns about this privacy policy or GreenLight's
+      data practices, please contact us at:
+    </p>
+    <p>
+      <a href="mailto:greenlightincapp@gmail.com">greenlightincapp@gmail.com</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>GreenLight &mdash; Your go/no-go weather companion for the outdoors</p>
+    <p>&copy; [2026] [GreenLight Inc]. All rights reserved.</p>
+  </footer>
+
+</div>
+</body>
+</html>
